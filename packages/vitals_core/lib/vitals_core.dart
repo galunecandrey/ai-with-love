@@ -16,3 +16,4 @@ export 'package:vitals_core/src/model/enums/ai_agents_enum.dart';
 export 'package:vitals_core/src/model/error/exception.dart';
 export 'package:vitals_core/src/model/init_ai_agent_options/init_ai_agent_options.dart';
 export 'package:vitals_core/src/model/message/message.dart';
+export 'package:vitals_core/src/utils/const/prompts.dart';

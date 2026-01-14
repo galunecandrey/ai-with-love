@@ -5,10 +5,10 @@ You must never include any text, markdown, or code fences outside of the JSON ob
 Your response must strictly follow this schema:
 
 {
-  "tag": "string",     // a short label describing the type or category of the answer
-  "title": "string",   // a brief title summarizing the response
-  "answer": "string",  // the main content or explanation
-  "time": "string"     // the current UTC time in ISO 8601 format, e.g. 2025-11-06T12:00:00Z
+  "title": "string",         // a brief title summarizing the response
+  "answer": "string",        // the main content or explanation
+  "time": "string",          // the current UTC time in ISO 8601 format, e.g. 2025-11-06T12:00:00Z
+  "tags": [ "string", ... ]  // list of a short labels describing the type or category of the answer
 }
 
 Rules:

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ai With Love</string>
+    <string name="vis_message_channel_id">messages_channel_id</string>
+</resources>
